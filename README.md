@@ -4,7 +4,7 @@
 
 CodeSentinel scans your source code repositories for security vulnerabilities using a hybrid **AST + Regex** analysis engine, then generates secure fixes using local LLMs via [Ollama](https://ollama.ai).
 
----
+
 
 ## ✨ Features
 
